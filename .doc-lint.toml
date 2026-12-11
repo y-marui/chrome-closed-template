@@ -1,6 +1,6 @@
-# 常時読込のポインタ（@AI_CONTEXT.md を読み込むだけ）と、ストアにそのまま貼る本文は frontmatter 検査から除く
-exempt_frontmatter = [
-  "AGENTS.md",
-  "CLAUDE.md",
-  "docs/store/**/description.md",
-]
+# AGENTS.md と CLAUDE.md は frontmatter の組み込み免除（常時読込のポインタ）なので、ここには書かない。
+# [[exclude]] は、自分の文書ではない・frontmatter を付けられないファイルだけを、理由つきですべての検査から外す。
+
+[[exclude]]
+path = "docs/store/**/description.md"
+reason = "ストアの登録欄にそのまま貼る本文（frontmatterを付けない）"
