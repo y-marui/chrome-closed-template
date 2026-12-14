@@ -35,7 +35,6 @@ Chrome 拡張機能テンプレート。background / content / popup / shared �
 | `src/shared/message-types.js` | メッセージタイプ定数 |
 | `src/shared/utils.js` | 純粋関数（Chrome API 非依存） |
 
-ファイルレベルの詳細は [file-map.md](file-map.md) を参照。
 
 ## Edit Guide
 

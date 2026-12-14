@@ -26,7 +26,6 @@ description: セッションをまたぐ AI コンテキストの主ファイル
 2. **DEVELOPING.md** — ビルド・実装規約・命名規則
 
 必要に応じて、末尾の「Reference Docs」の文書を参照する（順不同）。
-`docs/file-map.md` は情報が足りない・古い場合に、適宜探索して追記・更新する。
 
 ## Project Overview
 
@@ -167,7 +166,6 @@ Chrome 拡張は **Buy Me a Coffee** を使用し、独自課金システムは�
 ## Reference Docs
 
 - [アーキテクチャ・編集ガイド](docs/architecture.md)
-- [ファイルマップ](docs/file-map.md)
 - [機能仕様・パーミッション](docs/specification.md)
 - [セキュリティチェックリスト](docs/security-checklist.md)
 - [リリースプロセス](docs/release-process.md)
